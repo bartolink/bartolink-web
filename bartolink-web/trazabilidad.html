@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trazabilidad de la Trufa | BARTOLINK</title>
+  <meta name="description" content="Trazabilidad del campo a la mesa mediante tecnología RFID para trufa negra.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-header">
+      <a href="index.html" class="nav-logo">BARTO<span>LINK</span></a>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="monitorizacion.html">Monitorización</a></li>
+      <li><a href="trazabilidad.html" class="active">Trazabilidad</a></li>
+    </ul>
+    <button class="mobile-menu-btn" id="mobile-menu-btn">Menú</button>
+  </nav>
+
+  <header class="hero-section" style="background-image: url('route_map.png'); min-height: 40vh;">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Trazabilidad de la Trufa</h1>
+      <p>Garantizando la autenticidad origen-destino con sistemas RFID.</p>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="section-wrapper">
+      <div class="split-content">
+        <div class="split-text">
+          <span class="tag">DEL CAMPO A LA MESA</span>
+          <h2>Autenticación y Valor Añadido</h2>
+          <p>El fraude y las importaciones de especies de menor calidad (como Tuber indicum) merman el valor del mercado nacional. En <strong>BARTOLINK</strong> implementamos un sistema integral <strong>RFID (Identificación por Radiofrecuencia)</strong> para cada lote de recolección.</p>
+          <p>Desde el momento en que el perro buscador marca la trufa, se asocia a un tag electrónico que registra las coordenadas GPS, fecha de recolección, sector de la finca, lote de lavado y conservación. Esta información es blindada y acompaña a la trufa en toda la cadena de frío.</p>
+        </div>
+        <div class="split-image-container">
+           <img src="trazabilidad_en_movil.png" alt="Ruta mapa Rubielos de Mora a Madrid en el movil o en restaurante">
+        </div>
+      </div>
+    </div>
+
+    <div class="section-wrapper">
+      <h3 class="text-center" style="margin-bottom: 4rem;">Fases del Sistema RFID</h3>
+      
+      <!-- FASE 1 -->
+      <div class="split-content" style="margin-bottom: 5rem;">
+        <div class="split-text">
+          <span class="tag">FASE 1</span>
+          <h2>Etiquetado en Campo</h2>
+          <p>La trazabilidad comienza en el momento de la extracción con la ayuda de nuestros perros truferos. Inmediatamente después de sacar la Tuber Melanosporum de la tierra, nuestros recolectores utilizan una app móvil para vincular un micro-tag RFID o NFC asociado al sector geográfico exacto y la fecha de recolección.</p>
+        </div>
+        <div class="split-image-container">
+           <img src="phase1.png" alt="Etiquetado RFID de trufa negra en campo">
+        </div>
+      </div>
+
+      <!-- FASE 2 -->
+      <div class="split-content" style="flex-direction: row-reverse; margin-bottom: 5rem;">
+        <div class="split-text">
+          <span class="tag" style="background-color: var(--barto-gray-dark);">FASE 2</span>
+          <h2>Central de Clasificación</h2>
+          <p>Tras la recolecta, cada pieza entra a nuestras instalaciones. Mediante cintas transportadoras mecanizadas y arcos de lectura RFID de ultra alta frecuencia (UHF), logramos leer lotes enteros automáticamente. Los datos de la auditoría de peso, lavado, control de calidad y calibre se adjuntan irrevocablemente a la etiqueta original de la trufa.</p>
+        </div>
+        <div class="split-image-container">
+           <img src="phase2_simple.png" alt="Arcos de escaneo RFID sencillos en almacén clasificador">
+        </div>
+      </div>
+
+      <!-- FASE 3 -->
+      <div class="split-content">
+        <div class="split-text">
+          <span class="tag">FASE 3</span>
+          <h2>Experiencia de Alta Cocina</h2>
+          <p>Cuando el producto llega a la cadena de restauración, el empaquetado del producto presenta un tag interactivo. El comensal final puede escanear la pieza con un smartphone para desvelar un certificado digital validado por BARTOLINK garantizando una trazabilidad pura en su viaje, desde la recolección en el campo hasta un gran destino gastronómico.</p>
+        </div>
+        <div class="split-image-container">
+           <img src="phase3_modern.png" alt="Plato con trufa y caja con tecnología RFID listos para el cliente. Interfaz moderna BARTOLINK.">
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Inteligencia Agrícola <span class="footer-highlight">BARTOLINK</span>.</p>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

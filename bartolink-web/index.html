@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BARTOLINK | Servicios Tecnológicos para Truficultura</title>
+  <meta name="description" content="Servicios tecnológicos avanzados sobre Tuber Melanosporum. Monitorización IoT y Trazabilidad RFID de la trufa negra.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-header">
+      <a href="index.html" class="nav-logo">BARTO<span>LINK</span></a>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="monitorizacion.html">Monitorización</a></li>
+      <li><a href="trazabilidad.html">Trazabilidad</a></li>
+    </ul>
+    <button class="mobile-menu-btn" id="mobile-menu-btn">Menú</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section" style="background-image: url('hero.png');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="tag">Empresa Familiar de Ingeniería Agricola</span>
+      <h1>TECNOLOGÍA AL SERVICIO DE LA TRUFA NEGRA</h1>
+      <p>BARTOLINK fusiona la tradición de la naturaleza con sistemas de ingeniería avanzada para asegurar el crecimiento y la autenticidad de la prestigiosa Tuber Melanosporum en tus plantaciones.</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <section class="section-wrapper text-center">
+      <h2>Nuestros Servicios Tecnológicos</h2>
+      <p style="max-width: 700px; margin: 0 auto; color: var(--barto-text-light);">Descubre cómo modernizamos el cultivo de la carrasca trufera aportando soluciones líderes de vanguardia.</p>
+
+      <div class="services-grid">
+        <!-- Service 1: Monitorizacion -->
+        <article class="service-card">
+          <img src="monitorizacion.png" alt="Sensor IoT en carrasca trufera" class="service-img">
+          <div class="service-content">
+            <h3>Monitorización de Plantaciones</h3>
+            <p>Sistemas autónomos energéticamente con sensores IoT para evaluar la humedad estructural del suelo, nutrientes y conductividad usando redes inalámbricas LPWAN.</p>
+            <a href="monitorizacion.html" class="btn-primary">Descubrir Sistema</a>
+          </div>
+        </article>
+
+        <!-- Service 2: Trazabilidad -->
+        <article class="service-card">
+          <img src="trazabilidad_en_movil.png" alt="Trazabilidad RFID Trufa Negra" class="service-img">
+          <div class="service-content">
+            <h3>Trazabilidad de la Trufa</h3>
+            <p>Garantía de origen. Autenticación y rastreo de cada pieza desde la recolección en el campo hasta su emplatado en alta cocina mediante tecnología RFID.</p>
+            <a href="trazabilidad.html" class="btn-primary">Descubrir Sistema</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Inteligencia Agrícola <span class="footer-highlight">BARTOLINK</span>. Garantizando el oro negro de nuestra tierra.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('nav-links');
+    if (btn && menu) {
+      btn.addEventListener('click', () => menu.classList.toggle('active'));
+    }
+  </script>
+</body>
+</html>

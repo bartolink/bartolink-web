@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitorización de Plantaciones | BARTOLINK</title>
+  <meta name="description" content="Sistemas de monitorización IoT para el cultivo de Tuber Melanosporum.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-header">
+      <a href="index.html" class="nav-logo">BARTO<span>LINK</span></a>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="monitorizacion.html" class="active">Monitorización</a></li>
+      <li><a href="trazabilidad.html">Trazabilidad</a></li>
+    </ul>
+    <button class="mobile-menu-btn" id="mobile-menu-btn">Menú</button>
+  </nav>
+
+  <header class="hero-section" style="background-image: url('monitorizacion.png'); min-height: 40vh;">
+    <div class="hero-overlay" style="background: rgba(53, 121, 110, 0.7);"></div>
+    <div class="hero-content">
+      <h1>Monitorización de Plantaciones</h1>
+      <p>Control de variables críticas para el cultivo de Tuber Melanosporum con el objetivo de reducir la huella hídrica de la plantación.</p>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="section-wrapper">
+      <div class="split-content">
+        <div class="split-text">
+          <span class="tag">PRECISIÓN AGRONÓMICA</span>
+          <h2>Redes Privadas IoT para Truficultura</h2>
+          <p>En <strong>BARTOLINK</strong> entendemos que el suelo es el ecosistema vivo del que depende la trufa negra. Desplegamos sistemas de monitorización avanzados utilizando redes <strong>LoRaWAN</strong> de largo alcance y bajo consumo, permitiendo la lectura en tiempo real del estado de cada sector de la finca, independientemente de la cobertura móvil existente.</p>
+          <p>Instalamos nodos de medición multinivel en el sistema radicular de la carrasca trufera.</p>
+        </div>
+        <div class="split-image-container">
+           <img src="monitorizacion.png" alt="Sensor IoT en el campo">
+        </div>
+      </div>
+    </div>
+
+    <!-- Nodos LoRaWAN Section -->
+    <div class="section-wrapper">
+      <div class="split-content" style="flex-direction: row-reverse;">
+        <div class="split-text">
+          <span class="tag" style="background-color: var(--barto-gray-dark);">HARDWARE EN CAMPO</span>
+          <h2>Nodos Sensores LoRaWAN</h2>
+          <p>Nuestra infraestructura cuenta con estaciones base gateways y <strong>nodos sensores cilíndricos de alta precisión</strong> que se integran de forma natural en el entorno geológico de la carrasca. Su diseño hermético y robusto resiste condiciones climáticas adversas, midiendo de manera constante los valores críticos del subsuelo durante toda la campaña.</p>
+        </div>
+        <div class="split-image-container">
+           <img src="lorawan_sensor.png" alt="Sensor cilíndrico LoRaWAN en la tierra seca">
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div class="section-wrapper">
+      <div class="split-content">
+        <div class="split-text">
+          <span class="tag">SOFTWARE ANALÍTICO</span>
+          <h2>Dashboard de Mando Integral</h2>
+          <p>Transformamos los datos brutos en <strong>decisiones estratégicas</strong>. El Dashboard online de BARTOLINK provee una interfaz oscura, limpia y moderna donde los productores pueden visualizar gráficas de tendencias sobre la humedad freática, alertas tempranas de estrés hídrico y cruces de datos con predicciones meteorológicas, todo desde cualquier dispositivo móvil o tablet.</p>
+        </div>
+        <div class="split-image-container">
+           <img src="truffle_dashboard_branded.png" alt="Dashboard analítico oscuro con logo BARTOLINK">
+        </div>
+      </div>
+    </div>
+    
+    <div class="section-wrapper" style="background-color: var(--bg-earthy); padding: 3rem; border-radius: 8px;">
+      <h3 style="margin-bottom: 2rem; color: var(--barto-green-dark);" class="text-center">Parámetros Controlados</h3>
+      <div class="services-grid" style="margin-top: 0; gap: 2rem;">
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+          <h4 style="color: var(--barto-gray-dark); margin-bottom: 0.5rem; font-size: 1.2rem;">Humedad y Temperatura del Suelo</h4>
+          <p style="font-size: 0.95rem;">Sensores capacitivos y TDR a diferentes profundidades (15cm, 30cm, 45cm) para asegurar el estrés hídrico óptimo en época estival y evitar pudriciones en invierno.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+          <h4 style="color: var(--barto-gray-dark); margin-bottom: 0.5rem; font-size: 1.2rem;">Riego Inteligente Automático</h4>
+          <p style="font-size: 0.95rem;">Algoritmos de IA que cruzan datos meteorológicos con la humedad del bulbo activo, activando electroválvulas inalámbricas solo cuando el hongo lo necesita.</p>
+        </div>
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+          <h4 style="color: var(--barto-gray-dark); margin-bottom: 0.5rem; font-size: 1.2rem;">Conductividad Eléctrica</h4>
+          <p style="font-size: 0.95rem;">Monitorización de la concentración de sales para optimizar la posible absorción de nutrientes y aditivos en las zonas productoras de quemados.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Inteligencia Agrícola <span class="footer-highlight">BARTOLINK</span>.</p>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
